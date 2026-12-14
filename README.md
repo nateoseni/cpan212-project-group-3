@@ -264,3 +264,8 @@ Use the following credentials to test the deployed application.
 **Live Application:** https://cpan212-project-group-3.vercel.app
 
 **Backend API:** https://pageturner-api-p0pn.onrender.com
+
+## M6 Final Presentation
+
+**YouTube Presentation:** https://youtube.com/shorts/Xl64ZXIJGfQ
+
